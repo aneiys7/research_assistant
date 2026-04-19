@@ -1,0 +1,44 @@
+Introduction to Artificial Intelligence
+======================================
+
+Artificial Intelligence (AI) refers to the simulation of human intelligence processes by computer systems.
+These processes include learning (acquiring information and rules for using it), reasoning (using rules to
+reach approximate or definite conclusions), and self-correction.
+
+Machine Learning is a subset of AI that enables systems to learn from data without being explicitly programmed.
+The main types of machine learning are:
+
+1. Supervised Learning: The algorithm learns from labeled training data.
+2. Unsupervised Learning: The algorithm finds patterns in unlabeled data.
+3. Reinforcement Learning: The algorithm learns by interacting with an environment and receiving rewards.
+
+Deep Learning is a subset of machine learning that uses neural networks with many layers (deep networks)
+to learn representations of data. It has revolutionized fields such as computer vision, speech recognition,
+and natural language processing.
+
+Large Language Models (LLMs) are AI systems trained on vast amounts of text data. They can generate
+human-like text, answer questions, summarize documents, and perform many other language tasks. Examples
+include GPT-4, Claude, and Gemini.
+
+Retrieval-Augmented Generation (RAG) combines the knowledge stored in a vector database with the
+generative capabilities of LLMs. Instead of relying solely on training data, RAG systems retrieve
+relevant documents and use them to generate more accurate and up-to-date responses.
+
+Agentic AI refers to AI systems that can autonomously take actions, use tools, and complete complex
+multi-step tasks. These agents can browse the web, run code, manage files, and collaborate with other agents.
+
+Multi-Agent Systems consist of multiple AI agents that each have specialized roles. They can communicate,
+coordinate, and work together to solve problems that would be difficult for a single agent.
+
+Vector Databases store embeddings (numerical representations) of text, images, or other data. They enable
+semantic search - finding information based on meaning rather than exact keyword matches. Popular options
+include FAISS, Chroma, Pinecone, and Weaviate.
+
+LangChain is a framework for building applications with LLMs. It provides tools for chaining prompts,
+managing memory, integrating external tools, and building agents.
+
+LangGraph extends LangChain with graph-based workflows, enabling stateful, multi-step agentic processes
+with branching logic and cycles.
+
+The Model Context Protocol (MCP) is a standard for connecting AI models to external tools and data sources.
+It enables AI systems to interact with filesystems, databases, APIs, and other services in a standardized way.

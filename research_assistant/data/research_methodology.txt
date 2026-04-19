@@ -1,0 +1,85 @@
+Research Methodology Guide
+===========================
+
+What is Research?
+Research is the systematic investigation into and study of materials and sources in order to establish
+facts and reach new conclusions. Effective research requires a structured approach.
+
+The Research Process
+--------------------
+
+Step 1: Define the Research Question
+Start with a clear, focused question. Broad topics should be narrowed down to specific, answerable questions.
+Ask yourself: What do I want to know? Why does it matter? What do I already know?
+
+Step 2: Background Research
+Before diving deep, gather background information to understand the landscape. Use encyclopedias, review
+articles, and textbooks to get an overview of the topic.
+
+Step 3: Find Primary Sources
+Primary sources are original materials such as:
+- Research papers and journal articles
+- Original data and statistics
+- Interviews and surveys
+- Historical documents
+
+Step 4: Evaluate Sources
+Apply the CRAAP test: Currency, Relevance, Authority, Accuracy, Purpose.
+- Currency: How recent is the information?
+- Relevance: Does it relate to your topic?
+- Authority: Who created it and what are their credentials?
+- Accuracy: Is the information supported by evidence?
+- Purpose: Why was the source created?
+
+Step 5: Synthesize Information
+Don't just summarize each source. Look for patterns, themes, agreements, and contradictions across sources.
+Create a coherent narrative that answers your research question.
+
+Step 6: Cite Your Sources
+Always give credit to original authors. Common citation formats include APA, MLA, and Chicago style.
+
+Types of Research
+-----------------
+
+Qualitative Research focuses on understanding phenomena through observation, interviews, and analysis of
+text. It aims to understand the "why" and "how" behind human behavior.
+
+Quantitative Research uses numerical data and statistical analysis. It aims to measure variables and
+test hypotheses.
+
+Mixed Methods Research combines qualitative and quantitative approaches for a more comprehensive understanding.
+
+Literature Review synthesizes existing research on a topic to identify gaps and context for new research.
+
+Meta-Analysis statistically combines results from multiple studies to draw overall conclusions.
+
+Academic Databases
+------------------
+
+For academic research, use trusted databases such as:
+- Google Scholar (free, broad coverage)
+- PubMed (biomedical research)
+- JSTOR (humanities and social sciences)
+- Semantic Scholar (AI-powered research discovery)
+- IEEE Xplore (engineering and technology)
+- arXiv (preprints in physics, math, CS, and more)
+
+Research Ethics
+---------------
+
+Always maintain integrity in research:
+- Do not plagiarize - always cite your sources
+- Do not fabricate or falsify data
+- Respect privacy and confidentiality
+- Obtain proper permissions for human subjects research
+- Disclose conflicts of interest
+
+Effective Note-Taking
+---------------------
+
+Use a systematic approach to take notes:
+1. Record the source information immediately
+2. Distinguish between direct quotes and paraphrases
+3. Note your own thoughts and reactions separately
+4. Organize notes by theme, not by source
+5. Review and consolidate notes regularly
